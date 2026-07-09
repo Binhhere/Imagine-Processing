@@ -20,17 +20,6 @@ A lightweight collection of image-processing lab materials for teaching and lear
 
 ---
 
-## 🧪 Lab categories (current + planned)
-
-- Lab1 — Intro to image processing (reading/saving images, grayscale conversion, histogram analysis, equalization, thresholding, blurring, flipping).
-- Lab2 — (placeholder) Edge detection, filters, and morphological operations.
-- Lab3 — (placeholder) Feature detection/descriptors (SIFT, ORB), matching.
-- Lab4 — (placeholder) Image segmentation and contour analysis.
-
-Folders follow the pattern `Lab<NUMBER>/` with an internal README and versioned notebooks `lab<N>_v1.ipynb`, `lab<N>_v2.ipynb` when updated.
-
----
-
 ## 🔧 Technologies & notable libraries
 
 - Language: Python 3.8+
